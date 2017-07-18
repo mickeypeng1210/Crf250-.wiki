@@ -1,2 +1,2 @@
 Welcome to the Crf250- wiki!
-中文測試
+保養中文測試
